@@ -1,0 +1,132 @@
+/* About Section Styles */
+.about-section {
+  background-color: var(--white);
+}
+
+.about-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.about-text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2xl);
+}
+
+.about-intro {
+  font-size: var(--text-lg);
+  line-height: 1.8;
+  color: var(--dark);
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Stats */
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--spacing-xl);
+  padding: var(--spacing-2xl);
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-lg);
+  backdrop-filter: blur(10px);
+}
+
+.stat-icon {
+  font-size: var(--text-4xl);
+  color: var(--secondary-color);
+}
+
+.stat-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-number {
+  font-size: var(--text-3xl);
+  font-weight: 800;
+  color: var(--white);
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: var(--text-sm);
+  color: rgba(255, 255, 255, 0.9);
+  margin-top: var(--spacing-xs);
+}
+
+/* Values */
+.about-values {
+  padding: var(--spacing-2xl);
+  background-color: var(--lighter-gray);
+  border-radius: var(--radius-xl);
+}
+
+.about-values h3 {
+  font-size: var(--text-2xl);
+  text-align: center;
+  margin-bottom: var(--spacing-xl);
+  color: var(--dark);
+}
+
+.values-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.values-list li {
+  padding: var(--spacing-md);
+  background-color: var(--white);
+  border-left: 4px solid var(--primary-color);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.values-list strong {
+  color: var(--primary-color);
+  display: block;
+  margin-bottom: var(--spacing-xs);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-stats {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+    padding: var(--spacing-lg);
+  }
+
+  .stat-item {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .stat-icon {
+    font-size: var(--text-3xl);
+  }
+
+  .stat-number {
+    font-size: var(--text-2xl);
+  }
+
+  .about-values {
+    padding: var(--spacing-lg);
+  }
+}
